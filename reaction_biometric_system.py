@@ -28,7 +28,7 @@ DEFAULT_DB = {
     "host": "localhost",
     "port": 3306,
     "user": "root",
-    "password": "asura",  # Set your local MySQL password or enter it in the connection popup
+    "password": "MySQLpassword",  # Set your local MySQL password or enter it in the connection popup
     "database": "biometric_reaction_db"
 }
 
