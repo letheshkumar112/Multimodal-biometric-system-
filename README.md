@@ -1,35 +1,32 @@
-🛡 Behavioral Biometric Security Monitor
+Multimodal Biometric Defense HUD
 
-A real-time desktop defense dashboard built with Python and MySQL that checks user input patterns continuously and stops bots or hijacked sessions before invalid records reach storage.
+Desktop security monitor in Python and MySQL that validates live user behavior and blocks automated scripts or hijacked sessions.
 
-🚀 Core Capabilities
+Features
 
-• Multi-Signal Behavioral Checks: Evaluates visual reaction timing, typing cadence between keystrokes, and cursor movement curves.
-• Automated Bot Filtering: Rejects unnaturally fast responses (under 100 ms), scripted key bursts (under 20 ms), straight-line cursor paths, and readings outside a 3-sigma user baseline.
-• Rolling User Baseline: Keeps the latest 10 verified sessions per user in MySQL and drops older entries automatically while keeping rejected attempts out.
-• Built-In Attack Testing: Includes test controls to trigger simulated macro scripts, linear cursor bots, and session anomalies during live demos.
+• Triple-Signal Verification: Tracks visual reaction speed, keystroke intervals, and cursor path curves.
+• Real-Time Threat Rules: Flags responses under 100 ms, key bursts under 20 ms, straight-line cursor moves, and 3-sigma anomalies.
+• Sliding MySQL History: Stores the newest 10 verified sessions per user and discards older or flagged entries.
+• Attack Simulator: Built-in controls to demonstrate macro scripts, cursor bots, and session hijacks live.
 
-🛠 Built With
+Stack
 
 • Python 3
-• Tkinter Desktop Interface
-• MySQL Database
-• 3-Sigma Statistical Thresholding
+• Tkinter GUI
+• MySQL
+• 3-Sigma Anomaly Detection
 
-⚙ Quick Setup
+Setup
 
-1. Download the projectbash
+1. Clone this repository:
+bash
 git clone https://github.com
 cd Multimodal-biometric-system-
 Use code with caution.
-2. Install packagesbash
+2. Install dependencies:
+bash
 pip install -r requirements.txt
 Use code with caution.
-3. Start MySQL locally
-	• Ensure MySQL is running on port 3306 (the app creates its schema and log table on first launch).
-4. Launch the dashboardbash
+3. Start local MySQL on port 3306 and run the app:
+bash
 python main.py
-Use code with caution.
-
-🧠 Verification Flow
-
